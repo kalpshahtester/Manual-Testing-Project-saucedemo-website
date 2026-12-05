@@ -1,117 +1,62 @@
-# 🎯 **Manual Testing Project – SauceDemo Web Application**
+# SauceDemo — Manual E-commerce Website Testing
 
-![Status](https://img.shields.io/badge/Project%20Status-Completed-brightgreen?style=flat-square)
-![Testing](https://img.shields.io/badge/Testing-Manual-blue?style=flat-square)
-![Coverage](https://img.shields.io/badge/Coverage-100%25-success?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Web%20App-orange?style=flat-square)
-![Author](https://img.shields.io/badge/Author-Kalp%20Shah-lightgrey?style=flat-square)
+**Independent Manual QA practice project** · Functional testing · Negative scenarios · Test design · Defect reporting
 
----
+**Application under test:** [SauceDemo](https://www.saucedemo.com/) (public training site). This is portfolio work and **not** a client engagement or employment at Sauce Labs.
 
-## 🌐 **Application Under Test**
-**URL:** https://www.saucedemo.com  
-**Type:** E-Commerce Demo Web Application  
+## Project snapshot
 
----
+| Documented measure | Project record |
+| --- | ---: |
+| Test scenarios | 47 |
+| Test cases | 62+ |
+| Execution records | 282 (matrix across six demo accounts) |
+| Recorded findings | 7 |
 
-# 📁 **Project Folder Structure**
+These are project-document figures, not a claim of full production coverage. The **severity and reproducibility of each finding** should be evaluated in the defect workbook. Several SauceDemo demo users deliberately exhibit faults; those expected training behaviors must not automatically be classified as critical production defects.
 
-```
-Manual-Testing-Project-saucedemo-website/
-│
-├── 01_Test_Plan/
-├── 02_High_Level_Requirements/
-├── 03_Test_Scenarios/
-├── 04_Test_Cases/
-├── 05_Execution_Results/
-├── 06_Bug_Report/
-├── 07_RTM/
-├── 08_Final_Summary/
-└── README.md
-```
+## What was tested?
 
----
+- Login with normal, locked-out and special demo accounts.
+- Product browsing, inventory details and sorting.
+- Shopping-cart changes and cart state.
+- Checkout form validation and order flow.
+- Positive and negative inputs, UI consistency and regression observations.
 
-# 📝 **Documents Included**
+## Open the original test evidence
 
-## **1️⃣ Test Planning**
-📄 Test Plan  
-📄 Strategy Overview  
+| QA deliverable | File |
+| --- | --- |
+| Test plan | [TEST PLAN – SAUCEDEMO WEBSITE.docx](./01_Test_Plan/TEST%20PLAN%20%E2%80%93%20SAUCEDEMO%20WEBSITE.docx) |
+| High-level requirements | [HLR – SAUCEDEMO WEBSITE.docx](./02_High_Level_Requirements/HLR%20-%20SAUCEDEMO%20WEBSITE.docx) |
+| Test scenarios | [TEST SCENARIOS – SAUCEDEMO WEBSITE.xlsx](./03_Test_Scenarios/TEST%20SCENARIOS%20%E2%80%93%20SAUCEDEMO%20WEBSITE.xlsx) |
+| Detailed test cases | [TEST CASE – SAUCEDEMO WEBSITE.xlsx](./04_Test_Cases/TEST%20CASE%20%E2%80%93%20SAUCEDEMO%20WEBSITE.xlsx) |
+| Execution summary (Excel) | [TEST SUMMARY REPORT.xlsx](./05_Execution_Results/TEST%20SUMMARY%20REPORT%20-%20SAUCEDEMO%20WEBSITE.xlsx) |
+| Bug report | [Bug Report.xlsx](./06_Bug_Report/Bug%20Report%20-%20SAUCEDEMO%20WEBSITE.xlsx) |
+| Requirements traceability | [RTM.xlsx](./07_RTM/RTM%20-%20SAUDEMO%20WEBSITE.xlsx) |
+| Final summary (Word) | [TEST SUMMARY REPORT.docx](./08_Final_Summary/TEST%20SUMMARY%20REPORT%20-%20SAUCEDEMO%20WEBSITE.docx) |
 
-## **2️⃣ Requirement Analysis**
-📄 High-Level Requirements (HLR)  
-📄 Functional & Non-Functional Requirements  
+## Demonstrated test design approach
 
-## **3️⃣ Test Design**
-📄 47 Test Scenarios  
-📄 62+ Test Cases (Functional / UI / Regression / Negative)
+1. Analyze application behavior and documented testing requirements.
+2. Create test scenarios and positive / negative cases.
+3. Execute against the six provided demo account variants.
+4. Record status, expected result and actual result with supporting evidence.
+5. Log findings with reproduction steps, context, severity and priority.
+6. Check traceability and summarize execution outcomes.
 
-## **4️⃣ Test Execution**
-📊 Execution Matrix (47 × 6 = 282 Results)  
-📊 Color-coded Execution Status  
-📄 Summary Reports (Word + Excel)
+**Sample focus:** The `problem_user` account can display unexpected product images. Compare the observed result with a normal account before recording a reproducible product-image finding.
 
-## **5️⃣ Traceability**
-🔗 RTM (Requirements → Scenarios → Test Cases → Execution)
+## Tools and limitations
 
-## **6️⃣ Defect Reporting**
-🐞 Bug Report (Bug ID, Severity, Priority, Steps, Expected/Actual)
+Tools: Microsoft Excel, Microsoft Word, browser DevTools and screenshot capture.
 
----
+- Manual testing only; no automated code or continuous test runner is included in this repository.
+- The test suite reflects an educational snapshot. The demo application's behavior may change.
+- `282 execution records` does not mean 282 unique test cases.
+- A coverage percentage is not asserted without independently verifying the defined requirement set.
+- Special demo-user defects may be deliberately seeded by the application's authors.
 
-# 🧪 **Demo Users Tested**
+**Prepared by:** Kalp Shah · Manual QA Tester
 
-| User Type | Description |
-|----------|-------------|
-| **standard_user** | Normal functioning user |
-| **locked_out_user** | Blocked at login |
-| **problem_user** | UI issues, broken images |
-| **performance_glitch_user** | Slow loading |
-| **error_user** | Checkout failures |
-| **visual_user** | UI styling inconsistencies |
-
----
-
-# 🔧 **Tools & Technologies**
-- Microsoft Excel  
-- Microsoft Word  
-- Chrome DevTools  
-- Snipping Tool  
-- Windows 11  
-
----
-
-# 🧠 **Testing Types Covered**
-✔ Functional Testing  
-✔ UI/UX Testing  
-✔ Negative Testing  
-✔ Regression Testing  
-✔ Exploratory Testing  
-✔ Validation Testing  
-
----
-
-# ⭐ **Project Highlights**
-
-🎯 100% Requirement Coverage  
-📌 47 Scenarios, 62+ Test Cases  
-📌 6 Demo Users Tested  
-📊 282 Execution Results  
-🐞 7 Critical Defects Logged  
-📘 Summary Report & RTM Included  
-
----
-
-# 🚀 **Summary**
-This project demonstrates a full Manual Testing lifecycle for the SauceDemo Web Application, covering planning, design, execution, defect logging, and reporting.  
-The results show stable performance for **standard_user**, with expected failures for special demo accounts.
-
----
-
-# 👨‍💻 **Prepared By**
-**Kalp Shah**  
-Manual QA Tester  
-
----
-
-# ❤️ **If you like this project, please ⭐ the repository!**
+[Read the portfolio case study](https://kalpshahtester.github.io/projects/saucedemo.html) · [Portfolio homepage](https://kalpshahtester.github.io/)
